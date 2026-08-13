@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Chaitra G | Dentist</title>
+  
+  <!-- SEO & Social Metadata -->
+  <meta name="description" content="Professional portfolio of Dr. Chaitra G, Dentist. Centered around thoughtful dental care, trust, clear communication, and a positive patient experience." />
+  <meta name="keywords" content="Dr. Chaitra G, Dentist, Dental Care, Oral Health, Patient Care, Professional Dentistry" />
+  <meta name="author" content="Dr. Chaitra G" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dr. Chaitra G | Dentist" />
+  <meta property="og:description" content="Professional portfolio of Dr. Chaitra G, Dentist. Thoughtful Dentistry. Professional Care." />
+  <meta property="og:image" content="https://media.licdn.com/dms/image/v2/D4E03AQG428wIrAAuMw/profile-displayphoto-shrink_800_800/B4EZZYAxeEHUAc-/0/1745233322221?e=1788393600&v=beta&t=Xi6DS6xtShvlDRJmSc5ncMJn9-QB6FehFne-WgD_TU4" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dr. Chaitra G | Dentist" />
+  <meta name="twitter:description" content="Professional portfolio of Dr. Chaitra G, Dentist." />
+  <meta name="twitter:image" content="https://media.licdn.com/dms/image/v2/D4E03AQG428wIrAAuMw/profile-displayphoto-shrink_800_800/B4EZZYAxeEHUAc-/0/1745233322221?e=1788393600&v=beta&t=Xi6DS6xtShvlDRJmSc5ncMJn9-QB6FehFne-WgD_TU4" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- JSON-LD Structured Data for Person / HealthcareProfessional -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dr. Chaitra G",
+    "jobTitle": "Dentist",
+    "description": "Professional Dentist focused on thoughtful dental care, patient communication, and professional oral health practices.",
+    "image": "https://media.licdn.com/dms/image/v2/D4E03AQG428wIrAAuMw/profile-displayphoto-shrink_800_800/B4EZZYAxeEHUAc-/0/1745233322221?e=1788393600&v=beta&t=Xi6DS6xtShvlDRJmSc5ncMJn9-QB6FehFne-WgD_TU4"
+  }
+  </script>
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- Header / Navigation -->
+  <header id="main-header" class="header">
+    <div class="container header-container">
+      <a href="#home" class="brand" aria-label="Dr. Chaitra G Home">
+        <span class="brand-name">Dr. Chaitra G</span>
+        <span class="brand-divider"></span>
+        <span class="brand-title">Dentist</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav id="desktop-nav" class="desktop-nav" aria-label="Primary Desktop Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#expertise" class="nav-link">Expertise</a></li>
+          <li><a href="#approach" class="nav-link">Approach</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#profile" class="nav-link">Profile</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Theme Switcher -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode" title="Switch theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-nav-content" aria-label="Primary Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#expertise" class="mobile-nav-link">Expertise</a></li>
+          <li><a href="#approach" class="mobile-nav-link">Approach</a></li>
+          <li><a href="#journey" class="mobile-nav-link">Journey</a></li>
+          <li><a href="#profile" class="mobile-nav-link">Profile</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-graphic" aria-hidden="true">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <svg class="dental-grid-pattern" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="clinical-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+              <path d="M 60 0 L 0 0 0 60" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.12"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#clinical-grid)" />
+        </svg>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal-fade-up">
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            <span class="eyebrow-text">DENTIST • PROFESSIONAL DENTAL CARE</span>
+          </div>
+
+          <h1 class="hero-name">Dr. Chaitra G</h1>
+          <p class="hero-title">Dentist</p>
+
+          <h2 class="hero-statement">Thoughtful Dentistry. Professional Care.</h2>
+
+          <p class="hero-description">
+            A modern professional dental portfolio centered around thoughtful care, trust, clear communication, and a positive patient experience.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#profile" class="btn btn-primary">Explore Profile</a>
+            <a href="#expertise" class="btn btn-secondary">View Expertise</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-scale">
+          <div class="portrait-frame-wrapper">
+            <div class="decorative-circle-1" aria-hidden="true"></div>
+            <div class="decorative-circle-2" aria-hidden="true"></div>
+            
+            <div class="portrait-frame portrait-frame-arched">
+              <img 
+                src="https://media.licdn.com/dms/image/v2/D4E03AQG428wIrAAuMw/profile-displayphoto-shrink_800_800/B4EZZYAxeEHUAc-/0/1745233322221?e=1788393600&v=beta&t=Xi6DS6xtShvlDRJmSc5ncMJn9-QB6FehFne-WgD_TU4" 
+                alt="Dr. Chaitra G - Dentist" 
+                class="portrait-img"
+                id="hero-profile-image"
+                onerror="this.onerror=null; this.src='./assets/dr-chaitra-g.jpg';"
+              />
+              <div class="floating-badge-top">DENTIST</div>
+            </div>
+
+            <!-- Professional Polish Floating Quote Card -->
+            <div class="floating-quote-card">
+              <p class="quote-card-eyebrow">PATIENT FIRST</p>
+              <p class="quote-card-text">'Communication and trust are the foundation of dental care.'</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <a href="#about" aria-label="Scroll down to About section">
+          <span class="mouse-icon">
+            <span class="wheel"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL POLISH SUMMARY BAR -->
+    <section class="summary-bar-section">
+      <div class="container">
+        <div class="summary-bar-grid">
+          <div class="summary-bar-item">
+            <h3 class="summary-bar-title">Oral Health</h3>
+            <p class="summary-bar-desc">Supporting awareness and responsible oral-care practices.</p>
+          </div>
+          <div class="summary-bar-item">
+            <h3 class="summary-bar-title">General Care</h3>
+            <p class="summary-bar-desc">A professional identity centered on high-standard dental focus.</p>
+          </div>
+          <div class="summary-bar-item">
+            <h3 class="summary-bar-title">Communication</h3>
+            <p class="summary-bar-desc">Clear and professional interaction with every patient.</p>
+          </div>
+          <div class="summary-bar-item">
+            <h3 class="summary-bar-title">Professionalism</h3>
+            <p class="summary-bar-desc">A responsible and polished healthcare presence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header text-center reveal-fade-up">
+          <span class="section-eyebrow">PROFESSIONAL IDENTITY</span>
+          <h2 class="section-title">About Dr. Chaitra G</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main-text reveal-fade-right">
+            <div class="editorial-card">
+              <p class="lead-paragraph">
+                Dr. Chaitra G is a Dentist with a professional identity centered around dental care, patient communication, and a thoughtful approach to the overall dental experience.
+              </p>
+              <div class="card-quote-accent">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="var(--accent-gold)" opacity="0.3">
+                  <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                </svg>
+                <p>Committed to fostering an environment of trust, respect, and clear understanding for every patient.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-highlights-grid reveal-fade-left">
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h3 class="highlight-title">Dentistry</h3>
+                <p class="highlight-desc">Professional identity in dental care.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h3 class="highlight-title">Patient Care</h3>
+                <p class="highlight-desc">A thoughtful approach to the patient experience.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h3 class="highlight-title">Communication</h3>
+                <p class="highlight-desc">Clear and professional interaction.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h3 class="highlight-title">Professionalism</h3>
+                <p class="highlight-desc">A responsible and polished healthcare presence.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREAS OF PROFESSIONAL FOCUS -->
+    <section id="expertise" class="section focus-section">
+      <div class="container">
+        <div class="section-header text-center reveal-fade-up">
+          <span class="section-eyebrow">CORE PRACTICE</span>
+          <h2 class="section-title">Professional Focus</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="focus-cards-grid">
+          <!-- Card 1 -->
+          <article class="focus-card reveal-stagger">
+            <div class="card-number">01</div>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">General Dental Care</h3>
+            <p class="focus-card-desc">Professional focus within dentistry.</p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="focus-card reveal-stagger">
+            <div class="card-number">02</div>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"/>
+                <path d="M8 14S10 16.5 12 16.5C14 16.5 16 14 16 14"/>
+                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                <line x1="15" y1="9" x2="15.01" y2="9"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Oral Health</h3>
+            <p class="focus-card-desc">Supporting awareness and responsible oral-care practices.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="focus-card reveal-stagger">
+            <div class="card-number">03</div>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Patient-Centered Care</h3>
+            <p class="focus-card-desc">Attention to individual concerns and experience.</p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="focus-card reveal-stagger">
+            <div class="card-number">04</div>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Dental Communication</h3>
+            <p class="focus-card-desc">Clear and professional communication.</p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="focus-card reveal-stagger">
+            <div class="card-number">05</div>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Preventive Care</h3>
+            <p class="focus-card-desc">Encouraging thoughtful oral-health practices.</p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="focus-card reveal-stagger">
+            <div class="card-number">06</div>
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <h3 class="focus-card-title">Professional Development</h3>
+            <p class="focus-card-desc">A mindset toward continued professional learning.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DENTAL CARE SECTION & PATIENT EXPERIENCE -->
+    <section id="approach" class="section approach-section">
+      <div class="container">
+        
+        <!-- Precision Care Header -->
+        <div class="editorial-banner text-center reveal-fade-up">
+          <span class="section-eyebrow">CLINICAL PHILOSOPHY</span>
+          <h2 class="editorial-title">Care With Precision</h2>
+          <p class="editorial-statement">
+            Thoughtful dentistry combines professional knowledge, communication, precision, and patient trust.
+          </p>
+          
+          <!-- Interactive Process Connector -->
+          <div class="process-flow-container" id="process-flow">
+            <svg class="connecting-line-svg" viewBox="0 0 800 4" fill="none" preserveAspectRatio="none">
+              <line x1="0" y1="2" x2="800" y2="2" stroke="var(--accent-gold)" stroke-width="2" stroke-dasharray="6 6" class="animated-path" />
+            </svg>
+
+            <div class="process-steps-grid">
+              <div class="process-step">
+                <div class="step-badge">1</div>
+                <h3 class="step-title">Understand</h3>
+              </div>
+              <div class="process-step">
+                <div class="step-badge">2</div>
+                <h3 class="step-title">Communicate</h3>
+              </div>
+              <div class="process-step">
+                <div class="step-badge">3</div>
+                <h3 class="step-title">Plan</h3>
+              </div>
+              <div class="process-step">
+                <div class="step-badge">4</div>
+                <h3 class="step-title">Care</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Patient Experience Timeline Section -->
+        <div class="patient-exp-wrapper">
+          <div class="section-header text-center reveal-fade-up">
+            <span class="section-eyebrow">PATIENT CENTRICITY</span>
+            <h2 class="section-title">A Thoughtful Patient Experience</h2>
+            <div class="gold-divider"></div>
+          </div>
+
+          <div class="timeline-container">
+            <div class="timeline-cards-grid">
+              <!-- Step 1 -->
+              <div class="timeline-card reveal-stagger">
+                <div class="timeline-header">
+                  <span class="timeline-number">01</span>
+                  <span class="timeline-badge-tag">LISTEN</span>
+                </div>
+                <h3 class="timeline-card-title">Listen</h3>
+                <p class="timeline-card-desc">Understand concerns and individual needs.</p>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="timeline-card reveal-stagger">
+                <div class="timeline-header">
+                  <span class="timeline-number">02</span>
+                  <span class="timeline-badge-tag">EXPLAIN</span>
+                </div>
+                <h3 class="timeline-card-title">Explain</h3>
+                <p class="timeline-card-desc">Communicate information clearly.</p>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="timeline-card reveal-stagger">
+                <div class="timeline-header">
+                  <span class="timeline-number">03</span>
+                  <span class="timeline-badge-tag">CARE</span>
+                </div>
+                <h3 class="timeline-card-title">Care</h3>
+                <p class="timeline-card-desc">Maintain a respectful and comfortable experience.</p>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="timeline-card reveal-stagger">
+                <div class="timeline-header">
+                  <span class="timeline-number">04</span>
+                  <span class="timeline-badge-tag">SUPPORT</span>
+                </div>
+                <h3 class="timeline-card-title">Support</h3>
+                <p class="timeline-card-desc">Encourage informed and responsible oral care.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL JOURNEY -->
+    <section id="journey" class="section journey-section">
+      <div class="container">
+        <div class="section-header text-center reveal-fade-up">
+          <span class="section-eyebrow">PATHWAY</span>
+          <h2 class="section-title">Professional Journey</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="minimal-journey-timeline">
+          <div class="journey-track-line"></div>
+
+          <div class="journey-node reveal-fade-up">
+            <div class="node-indicator"></div>
+            <div class="node-content">
+              <h3 class="node-title">Dentist</h3>
+              <p class="node-desc">Professional identity in dentistry.</p>
+            </div>
+          </div>
+
+          <div class="journey-node reveal-fade-up">
+            <div class="node-indicator"></div>
+            <div class="node-content">
+              <h3 class="node-title">Patient Care</h3>
+              <p class="node-desc">Focus on a thoughtful dental experience.</p>
+            </div>
+          </div>
+
+          <div class="journey-node reveal-fade-up">
+            <div class="node-indicator"></div>
+            <div class="node-content">
+              <h3 class="node-title">Continuous Growth</h3>
+              <p class="node-desc">Ongoing professional learning and development.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREMIUM PERSONAL BRAND CENTERPIECE (DARK EDITORIAL) -->
+    <section class="section brand-centerpiece-section">
+      <div class="brand-centerpiece-bg" aria-hidden="true">
+        <div class="ambient-glow"></div>
+        <svg class="line-art-bg" viewBox="0 0 1000 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 100 300 Q 500 100 900 300 T 100 300" stroke="var(--accent-gold)" stroke-width="1" opacity="0.15" />
+          <path d="M 200 400 Q 500 200 800 400" stroke="var(--accent-teal)" stroke-width="1.5" stroke-dasharray="10 10" opacity="0.2" />
+        </svg>
+      </div>
+
+      <div class="container relative-z">
+        <div class="centerpiece-content text-center reveal-scale">
+          <span class="centerpiece-tag">PERSONAL BRAND</span>
+          <h2 class="centerpiece-heading">Professional Dentistry. Human Care.</h2>
+          <p class="centerpiece-subtext">
+            A dental professional identity built around trust, communication, precision, and thoughtful care.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFILE SHOWCASE & VALUES -->
+    <section id="profile" class="section profile-showcase-section">
+      <div class="container">
+        <!-- Cinematic Image Section -->
+        <div class="profile-showcase-hero reveal-fade-up">
+          <div class="showcase-frame">
+            <img 
+              src="https://media.licdn.com/dms/image/v2/D4E03AQG428wIrAAuMw/profile-displayphoto-shrink_800_800/B4EZZYAxeEHUAc-/0/1745233322221?e=1788393600&v=beta&t=Xi6DS6xtShvlDRJmSc5ncMJn9-QB6FehFne-WgD_TU4" 
+              alt="Dr. Chaitra G - Dentist Profile Showcase" 
+              class="showcase-img"
+              onerror="this.onerror=null; this.src='./assets/dr-chaitra-g.jpg';"
+            />
+            <div class="showcase-overlay">
+              <div class="showcase-caption">
+                <h3 class="showcase-name">Dr. Chaitra G</h3>
+                <p class="showcase-role">Dentist</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Professional Values Grid -->
+        <div class="values-wrapper">
+          <div class="section-header text-center reveal-fade-up">
+            <span class="section-eyebrow">PRINCIPLES</span>
+            <h2 class="section-title">Core Values</h2>
+            <div class="gold-divider"></div>
+          </div>
+
+          <div class="values-cards-grid">
+            <!-- Value 1 -->
+            <div class="value-card reveal-stagger">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="12" y1="8" x2="12" y2="12"/>
+                  <line x1="12" y1="16" x2="12.01" y2="16"/>
+                </svg>
+              </div>
+              <h3 class="value-title">Precision</h3>
+              <p class="value-desc">Deliberate attention to detail in every aspect of professional dental care.</p>
+            </div>
+
+            <!-- Value 2 -->
+            <div class="value-card reveal-stagger">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <h3 class="value-title">Trust</h3>
+              <p class="value-desc">Fostering confidence through openness, integrity, and ethical clinical practice.</p>
+            </div>
+
+            <!-- Value 3 -->
+            <div class="value-card reveal-stagger">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </div>
+              <div class="value-title">Care</div>
+              <p class="value-desc">Prioritizing patient comfort, empathy, and a respectful healthcare journey.</p>
+            </div>
+
+            <!-- Value 4 -->
+            <div class="value-card reveal-stagger">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </div>
+              <h3 class="value-title">Communication</h3>
+              <p class="value-desc">Clear, transparent dialog ensuring patients feel informed and comfortable.</p>
+            </div>
+
+            <!-- Value 5 -->
+            <div class="value-card reveal-stagger">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <polyline points="16 11 18 13 22 9"/>
+                </svg>
+              </div>
+              <h3 class="value-title">Responsibility</h3>
+              <p class="value-desc">Upholding high standards of duty in every healthcare interaction.</p>
+            </div>
+
+            <!-- Value 6 -->
+            <div class="value-card reveal-stagger">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <h3 class="value-title">Continuous Learning</h3>
+              <p class="value-desc">Dedication to ongoing professional growth and dental knowledge development.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERSIZED PERSONAL BRAND STATEMENT -->
+    <section class="section brand-statement-section text-center">
+      <div class="container">
+        <div class="statement-wrapper reveal-fade-up">
+          <p class="statement-display-text">"Dentistry Built on Trust and Thoughtful Care."</p>
+          <div class="statement-sub-line">
+            <span>Dentist</span>
+            <span class="dot">•</span>
+            <span>Professional Dental Care</span>
+            <span class="dot">•</span>
+            <span>Patient Experience</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header text-center reveal-fade-up">
+          <span class="section-eyebrow">GET IN TOUCH</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="contact-card-container reveal-scale">
+          <p class="contact-lead-text">
+            For professional conversations, collaborations, or additional information, connect through the appropriate professional channel.
+          </p>
+
+          <div class="contact-form-wrapper">
+            <form id="professional-contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" class="form-input" placeholder="Enter your full name" required />
+                </div>
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="Professional Inquiry / Collaboration" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" class="form-input form-textarea" placeholder="Type your professional message here..." required></textarea>
+              </div>
+
+              <div class="form-actions text-center">
+                <button type="submit" class="btn btn-primary btn-submit">
+                  <span>Send Message</span>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </div>
+
+              <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="main-footer" class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-name">Dr. Chaitra G</span>
+            <span class="logo-title">Dentist</span>
+          </a>
+          <p class="footer-tagline">Thoughtful Dentistry. Professional Care.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#approach">Approach</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-back-to-top">
+          <a href="#home" id="back-to-top" class="back-top-btn" aria-label="Back to top">
+            <span>Back to Top</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="12" y1="19" x2="12" y2="5"></line>
+              <polyline points="5 12 12 5 19 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Dr. Chaitra G. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
